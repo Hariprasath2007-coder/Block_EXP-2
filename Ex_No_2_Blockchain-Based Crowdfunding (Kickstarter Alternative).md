@@ -1,4 +1,6 @@
 # Experiment 2: Blockchain-Based Crowdfunding (Kickstarter Alternative)
+## Name : HARI PRASATH E
+## Reg No : 212225040107
 ## Aim:
 To create a decentralized crowdfunding platform where donors contribute funds only if the campaign goal is met.
 
@@ -61,13 +63,9 @@ contract Crowdfunding {
 }
 ```
 # Expected Output:
-Users can contribute ETH to the campaign.
+<img width="1726" height="882" alt="image" src="https://github.com/user-attachments/assets/f67bb965-aa33-46a4-a9ec-2b2634306fec" />
+<img width="1720" height="878" alt="image" src="https://github.com/user-attachments/assets/94cd364d-cd19-4d82-885d-44ace228ee41" />
 
-
-If the goal is met, the creator can withdraw funds.
-
-
-If the goal is not met, contributors can claim a refund.
 
 
 # High-Level Overview:
